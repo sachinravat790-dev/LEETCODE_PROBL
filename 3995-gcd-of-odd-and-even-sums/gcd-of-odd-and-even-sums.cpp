@@ -1,21 +1,22 @@
 class Solution {
 public:
-    int gcdOfOddEvenSums(int nums) {
+    int gcdOfOddEvenSums(int n) {
         
 
-        int sumOdd=0;
-        int sumEven=0;
-        //  for sumodd
-        for(int i=1; i<=2*nums-1; i=i+2)
+        int sumodd =0;
+        int sumeven =0;
+        //odd ka sum
+        for(int i=1; i<=2*n;  i=i+2)
         {
-            sumOdd=sumOdd+i;
-        }
-        // for sumeven
-        for(int i=2; i<=2*nums; i=i+2)
-        {
-            sumEven=sumEven+i;
+            sumodd = sumodd +i;
         }
 
-    return  gcd(sumOdd , sumEven);
+        //even ka sum
+        for(int j =2; j<2*n; j=j+2)
+        {
+            sumeven = sumeven +j;
+        }
+        return gcd(sumodd ,sumeven);
+
     }
 };
